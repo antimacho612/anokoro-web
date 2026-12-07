@@ -16,7 +16,7 @@ catalog:
   css-tree: ^3.2.1
   fake-indexeddb: ^6.2.8
   idb: ^8.0.4
-  marked: ^18.2.1
+  marked: ^18.3.0
   parse5: ^8.1.1
   react: ^19.3.1
   react-dom: ^19.3.1
