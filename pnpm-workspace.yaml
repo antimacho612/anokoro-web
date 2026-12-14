@@ -14,7 +14,7 @@ catalog:
   "@types/react-dom": ^19.3.0
   "@vitejs/plugin-react": ^6.3.0
   css-tree: ^3.2.1
-  fake-indexeddb: ^6.2.8
+  fake-indexeddb: ^6.2.9
   idb: ^8.0.4
   marked: ^18.2.1
   parse5: ^8.1.1
