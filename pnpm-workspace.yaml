@@ -5,7 +5,7 @@ packages:
 catalogMode: prefer
 
 catalog:
-  "@playwright/test": ^1.65.1
+  "@playwright/test": ^1.65.2
   "@eslint-community/eslint-plugin-eslint-comments": ^4.8.1
   "@feature-sliced/steiger-plugin": ^0.8.2
   "@types/css-tree": ^3.2.0
